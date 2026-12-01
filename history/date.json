@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "id": "01M8R95E876GD3XKGC4Q2J6T5E",
-  "name": "世界历",
+  "id": "6de0a7a7426f4a1796caac0330694e15",
+  "name": "承明历",
   "calendar": {
     "months": [
       {
@@ -78,9 +78,74 @@
     }
   },
   "lunar": {
-    "anchor": null,
-    "cyclic": false
+    "anchor": {
+      "world": {
+        "year": "81",
+        "month": 9,
+        "day": 27
+      },
+      "lunar": {
+        "year": 2027,
+        "month": 8,
+        "day": 15,
+        "leap": false
+      }
+    },
+    "cyclic": true
   },
-  "events": [],
+  "events": [
+    {
+      "title": "浅紫生日",
+      "note": "",
+      "color": "#9678B6",
+      "start": {
+        "year": "62",
+        "month": 11,
+        "day": 6
+      },
+      "end": {
+        "year": "62",
+        "month": 11,
+        "day": 6
+      },
+      "allDay": true,
+      "startTime": "00:00",
+      "endTime": "23:59",
+      "id": "64fdf2a6-f6a7-42e8-bda3-cb76466aa3b8",
+      "recurrence": {
+        "frequency": "yearly",
+        "interval": 1,
+        "invalidDate": "skip",
+        "until": null
+      },
+      "exceptions": []
+    },
+    {
+      "title": "朔夜生日",
+      "note": "",
+      "color": "#301934",
+      "start": {
+        "year": "61",
+        "month": 10,
+        "day": 24
+      },
+      "end": {
+        "year": "61",
+        "month": 10,
+        "day": 24
+      },
+      "allDay": true,
+      "startTime": "09:00",
+      "endTime": "10:00",
+      "id": "03878e09-84b2-4f48-8598-360c419ce4ed",
+      "recurrence": {
+        "frequency": "yearly",
+        "interval": 1,
+        "invalidDate": "skip",
+        "until": null
+      },
+      "exceptions": []
+    }
+  ],
   "holidays": []
 }
