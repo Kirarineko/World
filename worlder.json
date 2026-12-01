@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "title": "World",
+  "sections": [
+    {
+      "id": "sec_basic",
+      "preset": "basic",
+      "title": "基础",
+      "path": "基础",
+      "order": 0
+    },
+    {
+      "id": "sec_character",
+      "preset": "character",
+      "title": "角色",
+      "path": "Character",
+      "order": 1,
+      "baseFile": "基础档案.md"
+    },
+    {
+      "id": "sec_city",
+      "preset": "city",
+      "title": "城市",
+      "path": "City",
+      "order": 2,
+      "baseFile": "基础档案.md"
+    },
+    {
+      "id": "sec_creature",
+      "preset": "creature",
+      "title": "生物",
+      "path": "生物",
+      "order": 3,
+      "baseFile": "基础档案.md",
+      "levels": [
+        "界",
+        "门",
+        "纲",
+        "目",
+        "科",
+        "属",
+        "种"
+      ]
+    },
+    {
+      "id": "sec_history",
+      "preset": "history",
+      "title": "历史",
+      "path": "history",
+      "order": 4,
+      "calendar": "date.json"
+    },
+    {
+      "id": "sec_map",
+      "preset": "map",
+      "title": "地图",
+      "path": "地图",
+      "order": 5
+    }
+  ]
+}
