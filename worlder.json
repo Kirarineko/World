@@ -56,6 +56,59 @@
       "title": "地图",
       "path": "地图",
       "order": 5
+    },
+    {
+      "id": "01M9Q260TRXYEWMSAN1NC43DBT",
+      "preset": "custom-card",
+      "title": "势力",
+      "path": "势力",
+      "order": 6,
+      "icon": "Swords",
+      "baseFile": "基础档案.md",
+      "facetGroups": [
+        {
+          "id": "tag_1",
+          "label": "地区"
+        },
+        {
+          "id": "tag_2",
+          "label": "类型"
+        },
+        {
+          "id": "tag_3",
+          "label": "tag"
+        }
+      ]
+    },
+    {
+      "id": "01M9Q995S74J0E1Y35WSM96Y9T",
+      "preset": "custom-card",
+      "title": "研究",
+      "path": "研究",
+      "order": 7,
+      "icon": "FlaskConical",
+      "baseFile": "基础档案.md",
+      "facetGroups": [
+        {
+          "id": "tag_1",
+          "label": "tag"
+        }
+      ]
+    },
+    {
+      "id": "01M9Q9R29Y4NVMYWSTYVT4DKH8",
+      "preset": "custom-card",
+      "title": "地理",
+      "path": "地理",
+      "order": 8,
+      "icon": "Compass",
+      "baseFile": "基础档案.md",
+      "facetGroups": [
+        {
+          "id": "tag_1",
+          "label": "类型"
+        }
+      ]
     }
   ]
 }
